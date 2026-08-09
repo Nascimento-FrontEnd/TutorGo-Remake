@@ -1,0 +1,12 @@
+{
+  "devDependencies": {
+    "prettier": "3.9.6",
+    "sass": "1.102.0",
+    "typescript": "7.0.2"
+  },
+  "scripts": {
+    "build-ts": "tsc",
+    "build-scss": "sass src/sass dist/css",
+    "format": "prettier --write"
+  }
+}
