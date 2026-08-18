@@ -1,0 +1,42 @@
+[
+  {
+    "Codigo": 1,
+    "NomeCategoria": "Design",
+    "QuantidadeCursos": 20
+  },
+  {
+    "Codigo": 2,
+    "NomeCategoria": "Gerenciamento",
+    "QuantidadeCursos": 15
+  },
+  {
+    "Codigo": 3,
+    "NomeCategoria": "Programação",
+    "QuantidadeCursos": 200
+  },
+  {
+    "Codigo": 4,
+    "NomeCategoria": "Negócios",
+    "QuantidadeCursos": 15
+  },
+  {
+    "Codigo": 5,
+    "NomeCategoria": "Áudio + Música",
+    "QuantidadeCursos": 5
+  },
+  {
+    "Codigo": 6,
+    "NomeCategoria": "Finanças",
+    "QuantidadeCursos": 10
+  },
+  {
+    "Codigo": 7,
+    "NomeCategoria": "Contabilidade",
+    "QuantidadeCursos": 3
+  },
+  {
+    "Codigo": 8,
+    "NomeCategoria": "Conteudista",
+    "QuantidadeCursos": 5
+  }
+]

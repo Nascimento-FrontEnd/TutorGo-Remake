@@ -1,0 +1,56 @@
+[
+  {
+    "NomeCurso": "Design de Interfaces",
+    "CategoriaCurso": 1,
+    "MediaAvaliacoes": 4.7,
+    "QuantidadeAulas": 25,
+    "QuantidadeAlunos": 30,
+    "TempoCurso": 4,
+    "PrecoCurso": 280.0
+  },
+  {
+    "NomeCurso": "Criação de Conteúdos Digitais",
+    "CategoriaCurso": 8,
+    "MediaAvaliacoes": 4.8,
+    "QuantidadeAulas": 28,
+    "QuantidadeAlunos": 30,
+    "TempoCurso": 4,
+    "PrecoCurso": 280.0
+  },
+  {
+    "NomeCurso": "Estratégias de Marketing",
+    "CategoriaCurso": 4,
+    "MediaAvaliacoes": 4.8,
+    "QuantidadeAulas": 30,
+    "QuantidadeAlunos": 45,
+    "TempoCurso": 4,
+    "PrecoCurso": 350.0
+  },
+  {
+    "NomeCurso": "Gerenciamento de Projetos Ágeis",
+    "CategoriaCurso": 2,
+    "MediaAvaliacoes": 4.2,
+    "QuantidadeAulas": 24,
+    "QuantidadeAlunos": 38,
+    "TempoCurso": 6,
+    "PrecoCurso": 350.0
+  },
+  {
+    "NomeCurso": "Finanças Corporativas",
+    "CategoriaCurso": 6,
+    "MediaAvaliacoes": 4.7,
+    "QuantidadeAulas": 22,
+    "QuantidadeAlunos": 25,
+    "TempoCurso": 5,
+    "PrecoCurso": 400.0
+  },
+  {
+    "NomeCurso": "Desenvolvimento Web Full Stack",
+    "CategoriaCurso": 3,
+    "MediaAvaliacoes": 4.9,
+    "QuantidadeAulas": 40,
+    "QuantidadeAlunos": 45,
+    "TempoCurso": 8,
+    "PrecoCurso": 500.0
+  }
+]
